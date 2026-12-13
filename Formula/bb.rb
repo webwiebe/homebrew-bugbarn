@@ -1,16 +1,16 @@
 class Bb < Formula
   desc "BugBarn"
   homepage "https://github.com/wiebe-xyz/bugbarn"
-  version "0.236.448"
+  version "0.236.449"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://webwiebe.nl/brew/bb-darwin-amd64-0.236.448.tar.gz"
-      sha256 "bb04c9c6304572edb47424efdf21d84e52627ac9efa54e4db26d2712a2a5faaf"
+      url "https://webwiebe.nl/brew/bb-darwin-amd64-0.236.449.tar.gz"
+      sha256 "5b78edd0a89e028f4c2bee27488f07436ca6f17d1f823f2e20880acaa26f71df"
     elsif Hardware::CPU.arm?
-      url "https://webwiebe.nl/brew/bb-darwin-arm64-0.236.448.tar.gz"
-      sha256 "e8c12ad4c13d3db061410e4dec1acf0c4438c34ac075f0dc4b002df180c4879d"
+      url "https://webwiebe.nl/brew/bb-darwin-arm64-0.236.449.tar.gz"
+      sha256 "822b80e92e489358245a26474cc3d258f58f10f2dee2b1da665cee714398e844"
     end
   end
 
