@@ -7,10 +7,10 @@ class Bugbarn < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://webwiebe.nl/brew/bugbarn-darwin-amd64-0.236.504.tar.gz"
-      sha256 "b1b5798d454c26545831871419f36e117f53ea318edcc9bc796a22926d92fdc2"
+      sha256 "a1e9ea0beb340ab9bf0407fee386c7ee3ebfdfeb2a1f2dfbf6b3a6fca9c01233"
     elsif Hardware::CPU.arm?
       url "https://webwiebe.nl/brew/bugbarn-darwin-arm64-0.236.504.tar.gz"
-      sha256 "cb077e1d5fd74f25176a2ca9d6dccf2988df32837940077c09e1d8ff4725c499"
+      sha256 "a50ecda5515b3824da09b3a3cd3c51f39c439bb30bf6aeb8a6cd800825c23c8b"
     end
   end
 
