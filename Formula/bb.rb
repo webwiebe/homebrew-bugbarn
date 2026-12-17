@@ -7,10 +7,10 @@ class Bb < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://webwiebe.nl/brew/bb-darwin-amd64-0.236.504.tar.gz"
-      sha256 "91213c1f52308aa03a93f2fb333908943b1b7eea115418efaecf3aed83deac71"
+      sha256 "bb899921e3e2dde7090d3e9d46f9863106c0a87b37c3fe756407185d523a773d"
     elsif Hardware::CPU.arm?
       url "https://webwiebe.nl/brew/bb-darwin-arm64-0.236.504.tar.gz"
-      sha256 "55ec374f0bac89b33b8feed9d08e7ecca02135b1e168f22494f95f418276f192"
+      sha256 "075521be685b5ecbdbbc53355557d6f58e988308e92f3e2522fbb76f3cbe4973"
     end
   end
 
